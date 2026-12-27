@@ -15,7 +15,7 @@ Todos os comandos estão em `just --list`.
 2. Crie uma branch a partir da `main`: `feat/…`, `fix/…`, `docs/…`, `refactor/…`, `chore/…`.
 3. Mudança de comportamento vem com teste; correção de bug vem com teste que a reproduz.
 4. Commits em [Conventional Commits](https://www.conventionalcommits.org/pt-br/v1.0.0/), em inglês.
-5. Abra o PR preenchendo o template. O título do PR também deve ser Conventional — ele vira o commit do squash.
+5. Abra o PR preenchendo o template. O merge é por rebase: cada commit da branch entra na `main`, então todos precisam ser Conventional e fazer sentido sozinhos. O título do PR também deve ser Conventional.
 
 Features maiores usam specs em `docs/specs/` (veja [docs/workflow.md](docs/workflow.md)). Decisões arquiteturais ficam em [docs/adr/](docs/adr/).
 

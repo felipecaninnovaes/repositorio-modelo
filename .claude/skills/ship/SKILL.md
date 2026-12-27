@@ -18,7 +18,7 @@ Opções: $ARGUMENTS
 3. **CHANGELOG:** garanta a entrada em `[Unreleased]` se houver mudança visível ao usuário.
 4. **Push:** `git push -u origin <branch>` (pedirá confirmação).
 5. **PR:** `gh pr create` com
-   - título Conventional — vira a mensagem do squash merge;
+   - título Conventional (o merge é por rebase: os commits da branch entram como estão na `main`);
    - corpo seguindo [.github/pull_request_template.md](../../../.github/pull_request_template.md): resumo, link da spec, como foi verificado (comandos e resultado), riscos, checklist preenchido;
    - `--draft` se o usuário pediu ou se há pendências.
 6. Devolva o link do PR. **Não faça merge**: isso é decisão humana.

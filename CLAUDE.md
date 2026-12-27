@@ -20,7 +20,7 @@ TODO(bootstrap): 1–2 frases — o que é, para quem, e o que **não** é.
 ## Convenções que não estão no código
 - Idioma: código, identificadores, comentários e commits em **inglês**; docs, specs e ADRs em **pt-BR**.
 - Commits: Conventional Commits (`feat`, `fix`, `refactor`, `perf`, `test`, `docs`, `build`, `ci`, `chore`; `!` = breaking). Validado no `commit-msg` e no título do PR.
-- Branches curtas a partir de `main`: `feat/`, `fix/`, `refactor/`, `docs/`, `chore/`. Nunca commit direto em `main` (hook bloqueia). Merge via PR com squash.
+- Branches curtas a partir de `main`: `feat/`, `fix/`, `refactor/`, `docs/`, `chore/`. Nunca commit direto em `main` (hook bloqueia). Merge via PR com rebase (histórico linear, todos os commits preservados; nunca squash).
 - Testes: todo comportamento novo ou alterado tem teste. Bug fix começa por um teste que falha reproduzindo o bug.
 - Dependência nova: prefira stdlib ou o que já existe. Se adicionar, justifique no PR (licença compatível com MIT, manutenção ativa).
 - Decisão difícil de reverter (stack, formato de dados, contrato público, infra, segurança) → `/adr`.

@@ -5,4 +5,5 @@ Decisões difíceis de reverter, com contexto e alternativas. Crie com `/adr`. M
 | Nº | Decisão | Status |
 |---|---|---|
 | [0001](0001-record-architecture-decisions.md) | Registrar decisões arquiteturais com ADRs | aceito |
-| [0002](0002-ai-development-foundation.md) | Fundação para desenvolvimento assistido por IA | aceito |
+| [0002](0002-ai-development-foundation.md) | Fundação para desenvolvimento assistido por IA | aceito (squash substituído por 0003) |
+| [0003](0003-linear-history-rebase-merge.md) | Histórico linear: merge por rebase, sem squash | aceito |

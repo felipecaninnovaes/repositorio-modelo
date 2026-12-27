@@ -1,6 +1,7 @@
 name: pr-title
 
-# O título do PR vira a mensagem do squash merge, então precisa ser Conventional Commit.
+# O merge é por rebase (sem squash): os commits entram como estão e o hook commit-msg valida cada um.
+# O título do PR também é Conventional para manter PRs e release notes consistentes.
 on:
   pull_request:
     types: [opened, edited, synchronize, reopened]

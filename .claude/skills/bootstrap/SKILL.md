@@ -50,7 +50,8 @@ Na `main` vazia é permitido (o hook só bloqueia quando já há commits). O pre
 ## 6. GitHub (outward-facing — pergunte antes de cada passo)
 Ofereça executar com `gh`, mostrando o comando:
 - criar o repositório e fazer o push inicial da `main`;
-- ruleset na `main`: PR obrigatório, status checks `check` e `pr-title`, só squash merge, bloquear force push;
+- ruleset na `main`: PR obrigatório, status checks `check` e `pr-title`, só rebase merge (histórico linear sem squash), bloquear force push;
+- nas configurações do repositório: `allow_rebase_merge=true`, `allow_squash_merge=false`, `allow_merge_commit=false`;
 - habilitar Dependabot alerts/updates, secret scanning + push protection, private vulnerability reporting;
 - `delete_branch_on_merge`.
 

@@ -14,7 +14,7 @@ just check
 <!-- O que pode quebrar e como desfazer. -->
 
 ## Checklist
-- [ ] Título do PR em Conventional Commits (vira o commit do squash)
+- [ ] Título do PR em Conventional Commits (o merge é por rebase: cada commit também precisa ser Conventional)
 - [ ] `just check` passa localmente
 - [ ] Testes cobrem os critérios de aceite / reproduzem o bug corrigido
 - [ ] `CHANGELOG.md` atualizado (se visível ao usuário)
